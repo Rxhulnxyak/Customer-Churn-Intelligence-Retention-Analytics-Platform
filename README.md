@@ -2,6 +2,8 @@
 
 > An enterprise-grade, end-to-end data science and machine learning ecosystem that predicts customer churn, identifies strategic risk drivers, and delivers targeted business recommendations to maximize marketing ROI.
 
+### 🌐 [Live Interactive Dashboard Demo](https://customer-churn-intelligence-retention-analytics-platform-j5ma8.streamlit.app/)
+
 [![Python Version](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python)](https://www.python.org)
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.4-orange?style=for-the-badge&logo=scikit-learn)](https://scikit-learn.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.0-red?style=for-the-badge)](https://xgboost.readthedocs.io)
